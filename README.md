@@ -1,2 +1,2 @@
 # CGAT
-The code is being finalized and will be released shortly.
+The code will be released upon acceptance of the paper.
